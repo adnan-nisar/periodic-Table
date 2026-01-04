@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #82b4b9;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(18, 60px);
+    grid-template-rows: repeat(10, 60px);
+    gap: 4px;
+    max-width: 100%;
+}
+
+.element {
+    background-color: #333;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    cursor: pointer;
+    transition: transform 0.2s, z-index 0.2s, box-shadow 0.2s;
+    position: relative;
+    border-radius: 2px;
+}
+
+
+
+.number {
+    font-size: 8px;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+}
+
+.symbol {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.name {
+    font-size: 6px;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.non-metal {
+    background-color: #3d7ea6;
+}
+
+
+.noble-gas {
+    background-color: #5c3a5c;
+}
+
+
+.alkali-metal {
+    background-color: #a63d3d;
+}
+
+
+.alkaline-earth {
+    background-color: #a6703d;
+}
+
+
+.metalloid {
+    background-color: #3da67c;
+}
+
+.halogen {
+    background-color: #8c3da6;
+}
+
+.transition-metal {
+    background-color: #3d4ea6;
+}
+
+.post-transition {
+    background-color: #3da699;
+}
+.lanthanoid {
+    background-color: #a63d70;
+}
+
+
+.actinoid {
+    background-color: #a63d5c;
+}
+
+
+  
+
+    body {
+        justify-content: flex-start;
+     
+        overflow-x: auto;
+    }
+
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
